@@ -4,4 +4,5 @@ Type=Ultimate User=PCBASEM2 StartDate=2026-12-9 Years=0 Months=1 Days=0 RoayleOn
 Type=Ultimate User=Ali StartDate=2026-11-19 Years=0 Months=1 Days=1 RoayleOn=1 Hwid=70;03;90:822/72/78/22/68/:5::C5CEC6/9;3;/6C5C/C682/94CC37F42F;D
 Type=Ultimate User=Sheko StartDate=2026-11-20 Years=0 Months=1 Days=0 RoayleOn=1 Hwid=70;046;043522/38/5G/5E/E2/GEG;EDEF86/6CGF/6C5F/;35D/7G4DHGG;E2;4
 Type=Ultimate User=Abomalk StartDate=2026-12-12 Years=0 Months=1 Days=0 RoayleOn=1 Hwid=358046503;908722/38/5G/GD/:G/H6D4G85698/D857/6E98/:56;/G257493;F8C:
+Type=Ultimate User=zaid StartDate=2026-12-12 Years=0 Months=1 Days=0 RoayleOn=1 Hwid=3;4038:0:033;D6/4G/;;/59/72/7E254G24D6/26;;/2759/7228/7E29222:222;
 
